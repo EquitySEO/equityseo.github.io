@@ -1,1 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EquitySEO Open Resources | Free SEO Tools &amp; White-Hat Checklist</title>
+  <meta name="description" content="Official GitHub Pages hub for EquitySEO (a unit of Safe Services). Access free SEO tools, Google Business Profile optimization guides, and a practical white-hat backlink checklist." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://equityseo.github.io/" />
 
+  <!-- Open Graph -->
+  <meta property="og:title" content="EquitySEO Open Resources &amp; White-Hat SEO Checklist" />
+  <meta property="og:description" content="Practical SEO documentation, free web tools, and transparent link-building standards published by EquitySEO." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://equityseo.github.io/" />
+
+  <!-- Organization Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "EquitySEO",
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Safe Services"
+    },
+    "url": "https://equityseo.com/",
+    "email": "info@equityseo.com",
+    "telephone": "+918920193378",
+    "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJORV9GFbxDDkRUVAAJjaV0gA",
+    "sameAs": [
+      "https://www.linkedin.com/in/equityseo/",
+      "https://x.com/EquitySEO",
+      "https://www.facebook.com/EquitySEO",
+      "https://www.instagram.com/equityseo_official/",
+      "https://www.youtube.com/@EquitySEO",
+      "https://www.behance.net/equityseo"
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #ffffff;
+      --subtle: #f6f8fa;
+      --border: #d0d7de;
+      --text: #1f2328;
+      --muted: #59636e;
+      --accent: #0969da;
+      --accent-hover: #0550ae;
+      --green-bg: #dafbe1;
+      --green-text: #116329;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px 56px;
+    }
+    .container {
+      max-width: 840px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 24px;
+      margin-bottom: 28px;
+    }
+    .pill-status {
+      display: inline-block;
+      background: var(--green-bg);
+      color: var(--green-text);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 1.9rem;
+      line-height: 1.25;
+      margin-bottom: 10px;
+    }
+    h2 {
+      font-size: 1.3rem;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 14px;
+    }
+    h3 {
+      font-size: 1rem;
+      margin-bottom: 6px;
+    }
+    p {
+      color: var(--muted);
+      font-size: 0.96rem;
+      margin-bottom: 14px;
+    }
+    section {
+      margin-bottom: 34px;
+    }
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-default {
+      background: var(--subtle);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-default:hover { border-color: var(--accent); color: var(--accent); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+    }
+    .box {
+      background: var(--subtle);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+    }
+    .box p {
+      font-size: 0.89rem;
+      margin-bottom: 10px;
+    }
+    .box a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.88rem;
+    }
+    .box a:hover { text-decoration: underline; }
+    .checklist {
+      list-style: none;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .checklist li {
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.93rem;
+      color: var(--text);
+    }
+    .checklist li:last-child { border-bottom: none; }
+    .checklist strong {
+      display: block;
+      margin-bottom: 2px;
+    }
+    .checklist span {
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      margin-top: 8px;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+    }
+    th {
+      background: var(--subtle);
+      font-weight: 600;
+    }
+    td a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    td a:hover { text-decoration: underline; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="pill-status">Official Resource Hub &middot; EquitySEO (Safe Services)</span>
+      <h1>EquitySEO Open Documentation &amp; SEO Checklist</h1>
+      <p>
+        A lightweight reference hub maintained by the EquitySEO team. Here you can access our free SEO utilities, review our white-hat backlink quality checks, and reach our team directly.
+      </p>
+      <div class="btn-group">
+        <a class="btn btn-primary" href="https://equityseo.com/" target="_blank" rel="noopener noreferrer">EquitySEO.com</a>
+        <a class="btn btn-default" href="https://equityseo.com/free-tools/" target="_blank" rel="noopener noreferrer">Free SEO Tools</a>
+        <a class="btn btn-default" href="https://equityseo.com/contact-us/" target="_blank" rel="noopener noreferrer">Request a Site Audit</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Free Tools -->
+      <section>
+        <h2>Free SEO Tools &amp; Public Guides</h2>
+        <p>Practical utilities built to help business owners diagnose on-page and local search issues quickly.</p>
+        <div class="grid">
+          <div class="box">
+            <h3>Google Business Profile Optimizer</h3>
+            <p>Review category accuracy, profile completeness, and local ranking signals for Google Maps.</p>
+            <a href="https://equityseo.com/google-business-profile-optimizer/" target="_blank" rel="noopener noreferrer">Launch Tool &rarr;</a>
+          </div>
+          <div class="box">
+            <h3>Free SEO Toolkit</h3>
+            <p>Quick everyday checks for metadata, content clarity, and basic technical health.</p>
+            <a href="https://equityseo.com/free-tools/" target="_blank" rel="noopener noreferrer">Open Toolkit &rarr;</a>
+          </div>
+          <div class="box">
+            <h3>EquitySEO Insights</h3>
+            <p>Plain-English guides on sustainable rankings, site structure, and safe outreach.</p>
+            <a href="https://equityseo.com/insights/" target="_blank" rel="noopener noreferrer">Read Guides &rarr;</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Practical Checklist (Unique Value for Visitors) -->
+      <section>
+        <h2>6-Point White-Hat Backlink Quality Checklist</h2>
+        <p>Before pitching or accepting any link placement, our outreach team runs every referring domain through these basic safety checks:</p>
+        <ul class="checklist">
+          <li>
+            <strong>1. Real Audience &amp; Organic Traffic</strong>
+            <span>Does the site rank for genuine keywords and publish content meant for human readers rather than link buyers?</span>
+          </li>
+          <li>
+            <strong>2. Topical Relevance</strong>
+            <span>Does the publisher naturally cover your industry, region, or a closely connected business topic?</span>
+          </li>
+          <li>
+            <strong>3. Clean Outbound Link Profile</strong>
+            <span>Avoid sites packed with unrelated casino, spam, or paid directory outbound links on every post.</span>
+          </li>
+          <li>
+            <strong>4. Natural Anchor Text</strong>
+            <span>Use brand names, URLs, or natural contextual phrases instead of forcing exact-match commercial keywords.</span>
+          </li>
+          <li>
+            <strong>5. Clean Indexation Status</strong>
+            <span>Confirm the domain and recent articles are actively indexed on Google without manual penalty signs.</span>
+          </li>
+          <li>
+            <strong>6. Destination Page Readiness</strong>
+            <span>Make sure the target page on your own site loads fast, answers searcher intent, and has clean internal links.</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Official Directory & Contact Table -->
+      <section>
+        <h2>Official Contact &amp; Verification</h2>
+        <table>
+          <tbody>
+            <tr>
+              <th>Brand / Parent Entity</th>
+              <td>EquitySEO (A Unit of Safe Services)</td>
+            </tr>
+            <tr>
+              <th>Official Website</th>
+              <td><a href="https://equityseo.com/" target="_blank" rel="noopener noreferrer">https://equityseo.com/</a></td>
+            </tr>
+            <tr>
+              <th>Ethical Link Building</th>
+              <td><a href="https://equityseo.com/link-building/" target="_blank" rel="noopener noreferrer">equityseo.com/link-building/</a></td>
+            </tr>
+            <tr>
+              <th>Email</th>
+              <td><a href="mailto:info@equityseo.com">info@equityseo.com</a></td>
+            </tr>
+            <tr>
+              <th>Phone / WhatsApp</th>
+              <td><a href="tel:+918920193378">+91 89201 93378</a> &middot; <a href="https://wa.me/918920193378" target="_blank" rel="noopener noreferrer">WhatsApp Chat</a></td>
+            </tr>
+            <tr>
+              <th>Working Hours</th>
+              <td>Monday &ndash; Sunday, 9:00 AM &ndash; 9:00 PM IST</td>
+            </tr>
+            <tr>
+              <th>Google Business Profile</th>
+              <td><a href="https://www.google.com/maps/place/?q=place_id:ChIJORV9GFbxDDkRUVAAJjaV0gA" target="_blank" rel="noopener noreferrer">View on Google Maps &#8599;</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer>
+      <span>&copy; 2026 EquitySEO (A Unit of Safe Services)</span>
+      <span>
+        <a href="https://www.linkedin.com/in/equityseo/" target="_blank" rel="noopener noreferrer">LinkedIn</a> &middot;
+        <a href="https://x.com/EquitySEO" target="_blank" rel="noopener noreferrer">X</a> &middot;
+        <a href="https://www.facebook.com/EquitySEO" target="_blank" rel="noopener noreferrer">Facebook</a> &middot;
+        <a href="https://www.youtube.com/@EquitySEO" target="_blank" rel="noopener noreferrer">YouTube</a> &middot;
+        <a href="https://www.behance.net/equityseo" target="_blank" rel="noopener noreferrer">Behance</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>
