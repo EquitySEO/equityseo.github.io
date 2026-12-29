@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>EquitySEO Open Resources | Free SEO Tools &amp; White-Hat Checklist</title>
-  <meta name="description" content="Official GitHub Pages hub for EquitySEO (a unit of Safe Services). Access free SEO tools, Google Business Profile optimization guides, and a practical white-hat backlink checklist." />
+  <title>EquitySEO Open Resources | Free SEO Tools, Projects &amp; White-Hat Checklist</title>
+  <meta name="description" content="Official GitHub Pages hub for EquitySEO (a unit of Safe Services). Explore free SEO tools, supported client web projects, and our white-hat backlink checklist." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://equityseo.github.io/" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="EquitySEO Open Resources &amp; White-Hat SEO Checklist" />
-  <meta property="og:description" content="Practical SEO documentation, free web tools, and transparent link-building standards published by EquitySEO." />
+  <meta property="og:title" content="EquitySEO Open Resources, Projects &amp; White-Hat Checklist" />
+  <meta property="og:description" content="Free SEO utilities, supported business websites, and practical white-hat backlink checks published by EquitySEO." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://equityseo.github.io/" />
 
@@ -60,7 +60,7 @@
       padding: 32px 16px 56px;
     }
     .container {
-      max-width: 840px;
+      max-width: 860px;
       margin: 0 auto;
     }
     header {
@@ -99,7 +99,7 @@
       margin-bottom: 14px;
     }
     section {
-      margin-bottom: 34px;
+      margin-bottom: 36px;
     }
     .btn-group {
       display: flex;
@@ -131,11 +131,28 @@
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
       gap: 14px;
     }
+    .grid-projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 14px;
+    }
     .box {
       background: var(--subtle);
       border: 1px solid var(--border);
       border-radius: 8px;
       padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .cat-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 6px;
     }
     .box p {
       font-size: 0.89rem;
@@ -146,6 +163,7 @@
       text-decoration: none;
       font-weight: 600;
       font-size: 0.88rem;
+      word-break: break-word;
     }
     .box a:hover { text-decoration: underline; }
     .checklist {
@@ -202,15 +220,18 @@
     }
     footer a { color: var(--accent); text-decoration: none; }
     footer a:hover { text-decoration: underline; }
+    @media (max-width: 520px) {
+      .grid-projects { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
       <span class="pill-status">Official Resource Hub &middot; EquitySEO (Safe Services)</span>
-      <h1>EquitySEO Open Documentation &amp; SEO Checklist</h1>
+      <h1>EquitySEO Open Documentation, Projects &amp; SEO Checklist</h1>
       <p>
-        A lightweight reference hub maintained by the EquitySEO team. Here you can access our free SEO utilities, review our white-hat backlink quality checks, and reach our team directly.
+        A lightweight reference hub maintained by the EquitySEO team. Browse our free SEO utilities, view live websites we support, check our white-hat link standards, and connect with us directly.
       </p>
       <div class="btn-group">
         <a class="btn btn-primary" href="https://equityseo.com/" target="_blank" rel="noopener noreferrer">EquitySEO.com</a>
@@ -226,24 +247,109 @@
         <p>Practical utilities built to help business owners diagnose on-page and local search issues quickly.</p>
         <div class="grid">
           <div class="box">
-            <h3>Google Business Profile Optimizer</h3>
-            <p>Review category accuracy, profile completeness, and local ranking signals for Google Maps.</p>
+            <div>
+              <h3>Google Business Profile Optimizer</h3>
+              <p>Review category accuracy, profile completeness, and local ranking signals for Google Maps.</p>
+            </div>
             <a href="https://equityseo.com/google-business-profile-optimizer/" target="_blank" rel="noopener noreferrer">Launch Tool &rarr;</a>
           </div>
           <div class="box">
-            <h3>Free SEO Toolkit</h3>
-            <p>Quick everyday checks for metadata, content clarity, and basic technical health.</p>
+            <div>
+              <h3>Free SEO Toolkit</h3>
+              <p>Quick everyday checks for metadata, content clarity, and basic technical health.</p>
+            </div>
             <a href="https://equityseo.com/free-tools/" target="_blank" rel="noopener noreferrer">Open Toolkit &rarr;</a>
           </div>
           <div class="box">
-            <h3>EquitySEO Insights</h3>
-            <p>Plain-English guides on sustainable rankings, site structure, and safe outreach.</p>
+            <div>
+              <h3>EquitySEO Insights</h3>
+              <p>Plain-English guides on sustainable rankings, site structure, and safe outreach.</p>
+            </div>
             <a href="https://equityseo.com/insights/" target="_blank" rel="noopener noreferrer">Read Guides &rarr;</a>
           </div>
         </div>
       </section>
 
-      <!-- Practical Checklist (Unique Value for Visitors) -->
+      <!-- Supported Projects -->
+      <section>
+        <h2>Supported Projects &amp; Live Websites</h2>
+        <p>Selected businesses and web properties supported by EquitySEO for clean architecture, local discovery, and steady search visibility:</p>
+        <div class="grid-projects">
+          <div class="box">
+            <div>
+              <span class="cat-tag">Car Rental</span>
+              <h3>Safe Rent A Car</h3>
+              <p>Structured booking pages and local map signals focused on city and outstation car rental searches.</p>
+            </div>
+            <a href="https://saferentacar.in/" target="_blank" rel="noopener noreferrer">saferentacar.in &#8599;</a>
+          </div>
+
+          <div class="box">
+            <div>
+              <span class="cat-tag">Wedding Mobility</span>
+              <h3>GroomDrive</h3>
+              <p>Dedicated wedding car hire presence built to capture seasonal luxury vehicle enquiries.</p>
+            </div>
+            <a href="https://groomdrive.com/" target="_blank" rel="noopener noreferrer">groomdrive.com &#8599;</a>
+          </div>
+
+          <div class="box">
+            <div>
+              <span class="cat-tag">News &amp; Media</span>
+              <h3>Prime Headline</h3>
+              <p>Fast-crawling digital publication layout organized for clear topic indexing and readership.</p>
+            </div>
+            <a href="https://primeheadline.com/" target="_blank" rel="noopener noreferrer">primeheadline.com &#8599;</a>
+          </div>
+
+          <div class="box">
+            <div>
+              <span class="cat-tag">Brand Platform</span>
+              <h3>TrustIn</h3>
+              <p>Foundational search architecture and clean brand trust signals across core web pages.</p>
+            </div>
+            <a href="https://trustin.in/" target="_blank" rel="noopener noreferrer">trustin.in &#8599;</a>
+          </div>
+
+          <div class="box">
+            <div>
+              <span class="cat-tag">Business Services</span>
+              <h3>GoMaestro</h3>
+              <p>On-page structure, keyword clarity, and ethical authority support for organic lead flow.</p>
+            </div>
+            <a href="https://gomaestro.in/" target="_blank" rel="noopener noreferrer">gomaestro.in &#8599;</a>
+          </div>
+
+          <div class="box">
+            <div>
+              <span class="cat-tag">Wedding Events</span>
+              <h3>Ishu Wedding Band</h3>
+              <p>Regional SEO setup helping families find and contact wedding band services without friction.</p>
+            </div>
+            <a href="https://ishuweddingband.in/" target="_blank" rel="noopener noreferrer">ishuweddingband.in &#8599;</a>
+          </div>
+
+          <div class="box">
+            <div>
+              <span class="cat-tag">Legal Services</span>
+              <h3>Sagar Law Associates</h3>
+              <p>Practice-area visibility and local authority signals tailored for legal consultation searches.</p>
+            </div>
+            <a href="https://sagarlawassociates.com/" target="_blank" rel="noopener noreferrer">sagarlawassociates.com &#8599;</a>
+          </div>
+
+          <div class="box">
+            <div>
+              <span class="cat-tag">Local Logistics</span>
+              <h3>Safe Mini Truck Rental Service</h3>
+              <p>Focused local transport landing page built for direct commercial goods and mini-truck calls.</p>
+            </div>
+            <a href="https://sites.google.com/view/safe-mini-truck-rental-service" target="_blank" rel="noopener noreferrer">View Project Page &#8599;</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Practical Checklist -->
       <section>
         <h2>6-Point White-Hat Backlink Quality Checklist</h2>
         <p>Before pitching or accepting any link placement, our outreach team runs every referring domain through these basic safety checks:</p>
